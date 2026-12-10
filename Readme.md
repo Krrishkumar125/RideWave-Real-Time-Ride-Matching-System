@@ -87,8 +87,8 @@ ridewave/
 ### Installation
 
 ```bash
-git clone https://github.com/yourusername/ridewave.git
-cd ridewave
+git clone https://github.com/Krrishkumar125/RideWave-Real-Time-Ride-Matching-System.git
+cd RideWave-Real-Time-Ride-Matching-System
 npm install
 ```
 
